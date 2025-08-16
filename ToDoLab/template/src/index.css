@@ -1,0 +1,50 @@
+/* src/index.css */
+:root {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #5a2a4a; /* Texto morado-rosado */
+  background-color: #fff0f5; /* Fondo rosa claro */
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  color: #8b005d; /* Rosa oscuro para títulos */
+}
+
+button {
+  background-color: #ff69b4; /* Rosa principal */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+button:hover {
+  background-color: #ff1493; /* Rosa más oscuro */
+  transform: translateY(-2px);
+}
+
+/* Eliminamos el modo oscuro completamente */
+@media (prefers-color-scheme: light) {
+  :root {
+    background-color: #fff0f5; /* Mantiene fondo rosa */
+  }
+}
+
+/* Estilos para el contenedor principal */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}

@@ -1,0 +1,55 @@
+/* components/Form/TaskForm.css */
+.task-form {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px;
+  background: #ffebf2; /* Fondo rosa pastel */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.15);
+  border: 2px solid #ff69b4;
+}
+
+.task-form h2 {
+  color: #c71585; /* Rosa oscuro */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #ff69b4;
+  border-radius: 8px;
+  font-size: 16px;
+  background: #fff9fb; /* Fondo blanco rosado */
+  color: #5a2a4a; /* Texto morado-rosado */
+}
+
+.task-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.task-form button {
+  width: 100%;
+  padding: 14px;
+  background: #ff69b4; /* Rosa brillante */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.task-form button:hover {
+  background: #ff1493; /* Rosa más oscuro */
+  transform: translateY(-2px);
+}
